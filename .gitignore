@@ -1,0 +1,35 @@
+# Build output
+bin/
+obj/
+artifacts/
+publish/
+
+# Tests and coverage
+TestResults/
+*.trx
+coverage*.json
+coverage*.xml
+*.coverage
+
+# IDEs and editors
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.swp
+*.DotSettings.user
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+*.pfx
+
+# OS files
+.DS_Store
+Thumbs.db
+*.db
+*.db-wal
+*.db-shm
